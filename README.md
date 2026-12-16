@@ -2,6 +2,12 @@
 
 A responsive React application for managing job applications, tracking recruitment stages and organizing job search activity through a centralized dashboard.
 
+**Live Demo:** [Open Job Applications Tracker](https://job-application-tracker-chi-seven.vercel.app/)
+
+## Preview
+
+![Job Applications Tracker](./dashboard.png)
+
 ## Features
 
 - Create, edit and delete application records.
