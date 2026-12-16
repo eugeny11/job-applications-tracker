@@ -160,8 +160,6 @@ setErrors({})
      showToast('Application added')
   }
 
-  showToast('Application added')
-
   setFormData({
     company: '',
     position: '',
@@ -254,8 +252,13 @@ const handleClearAll = () => {
     return
   }
 
+  if (!window.confirm('Delete all saved applications?')) {
+    return
+  }
+
   setApplications([])
   setEditingId(null)
+  setErrors({})
 
   setFormData({
     company: '',
@@ -263,6 +266,8 @@ const handleClearAll = () => {
     status: '',
     date: '',
     notes: '',
+    employmentType: '',
+    location: '',
   })
 
   showToast('All applications cleared', 'error')

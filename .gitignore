@@ -22,3 +22,28 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Testing
+coverage/
+
+# Deployment
+.vercel/
+.netlify/
+
+# Operating system
+Thumbs.db
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Exported application records
+job-applications.json
+job-applications.csv
